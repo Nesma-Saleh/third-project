@@ -1,0 +1,254 @@
+*{padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+.nav li a{
+    font-size: 50;
+    width: 80px;
+    height: 80px;
+   border-radius: 20px;
+    background-color:rgba(59, 57, 57, 0.5);
+    margin-left:1600px;
+    
+}
+.card1{
+    position: relative;
+}
+.card1::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    transition: 0.5s;
+    background-color: rgba(66, 36, 175, 0);
+}
+.card1:hover::after{
+    width: 100%;
+    height: 100%;
+     background-color: rgba(60, 22, 129, 0.3);
+}
+.card1::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right:  0;
+    width: 0;
+    height: 0;
+    transition: 0.5s;
+    background-color: rgba(135, 121, 185, 0);
+}
+.card1:hover::before{
+    width: 100%;
+    height: 100%;
+     background-color: rgba(255, 255, 255, 0.3);
+}
+.card2::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+    background-color: rgba(135, 121, 185, 0.4);
+    border-radius: 20px;
+    z-index: 1;
+}
+.card2{
+    transition: 1s;
+    position: relative;
+}
+.card2:hover{
+    transform: scale(0.8);
+}
+.img1{
+    position: absolute;
+    z-index: 2;
+}
+.port1{
+    
+    box-shadow: 5px 5px 10px 10px gray;
+}
+   .line1{
+        position: fixed;
+         font-size: 80;
+         list-style-type: none;
+         margin-left: 1700px;    
+    }
+
+@media(max-width:567px){
+    .gg{
+        margin-left: -90px;
+       
+    }
+        .i11{
+        margin-left: 230px;
+    }
+     .i12{
+        margin-left: 238px;
+    }
+     .i13{
+        margin-left: 298px;
+    }
+    .line1{
+        position: fixed;
+         font-size: 70;
+         list-style-type: none;
+         margin-left: 350px;   
+    }
+    .parent{
+display: flex;
+flex-direction: column-reverse;
+height: min-content;
+
+}
+    .parent1{
+display: flex;
+flex-direction: column;
+height: min-content;
+
+}
+.div1{height: 300px;
+ overflow-y: hidden;
+   
+}
+.div2{
+    height: 200px;
+    
+}
+.imge1{
+clip-path: none;
+transition: clip-path 0.3s ease;
+width: 100%;
+height: 100%;
+object-fit: cover;
+
+}
+.imge11{
+clip-path: none;
+transition: clip-path 0.3s ease;
+width: 100%;
+height: 100%;
+object-fit: cover;
+
+
+}
+
+.div1-h2{
+    margin-left: 15px;
+    margin-top: 15px;
+}
+.div1-icons{
+    margin-left: -28px;
+    margin-top: 5px;
+}
+.content{
+    height: auto;
+    max-height: 200px;
+}
+.pag1 p{
+    height: auto;
+    max-height: 200px;
+}
+.line{
+background-color:blue;
+    margin-left: 20px;
+    margin-top: 10px;
+    height: 5px;
+    width: 50px;
+    border-radius: 4px;
+   
+}
+}
+.parent{
+    width: 80%;
+  box-shadow: 5px 5px 20px 10px gray;
+  display: flex;
+  margin: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.parent1{
+    width: 80%;
+  box-shadow: 5px 5px 20px 10px gray;
+  display: flex;
+  margin: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+ /* height: 550px; */
+}
+
+@media(min-width:992px){
+  .imge1{
+        clip-path: polygon(0 0,100% 0%,100% 100%, 5% 100%);
+        height: 100%;
+    }
+    .i11{
+        margin-left: 1630px;
+    }
+     .i12{
+        margin-left: 1640px;
+    }
+     .i13{
+        margin-left: 1705px;
+    }
+    .imge11{
+        clip-path: polygon(0 0,100% 0%,90% 100%,0 100%);
+        width: 97%;
+        height: 100%;
+    }
+    .pag1{
+        margin-left: 40px;
+        font-size: 18;
+    }
+    .line{
+    animation-name: change;
+    animation-duration: 1s;
+    margin-left: 40px;
+    margin-top: 10px;
+    animation-fill-mode: forwards;
+}
+@keyframes change{
+    from{
+        width: 0;
+        height: 0;
+        background-color: blue;
+    
+    }
+    to{
+        width: 120px;
+        height: 5px;
+        background-color: blue;
+        border-radius: 5px;
+    }
+}
+.div1-h2{
+    margin-left: 35px;
+    margin-top: 45px;
+}
+.div1-icons{
+    margin-left: -10px;
+    margin-top: 8px;
+}
+}
+.div1{
+    width: 1070px;
+    height: 500px;
+    
+}
+.div2{
+    width: 448px;
+    height: 500px;
+    overflow: hidden;
+}
+i:hover{
+ opacity: 0.5;
+}
+
+
+
+
+
